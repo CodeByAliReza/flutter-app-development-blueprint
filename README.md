@@ -4,6 +4,10 @@ An AI-ready operating system for discovering, evaluating, defining and designing
 
 **This is a product-first blueprint, not a Flutter starter application.** Its primary purpose is business analysis, product strategy, feature discovery and solution approach design. Flutter implementation is deliberately downstream.
 
+## Mandatory decision challenge: /grillme
+
+Before every file-execution batch, the agent must run the `/grillme` challenge protocol—even if the owner does not type the command. It must ask at least 5 and normally 5–10 contextual questions, challenge the reasoning behind every meaningful decision, expose assumptions and risks, compare alternatives, and confirm the execution scope before changing files. Questions should be asked progressively (normally 2–3 at a time), not dumped as a generic questionnaire. Reading files is exempt. See [the full /grillme protocol](02-requirements/grillme.md).
+
 ## Operating philosophy
 **Discover → Analyze → Decide → Design the approach → Specify → Approve → Develop**
 
@@ -73,6 +77,7 @@ Start with the customer, problem and business outcome, not screens or code. The 
 - Explore happy paths, alternate paths, failures, exceptions and abuse cases.
 - Separate evidence, confirmed facts, assumptions, hypotheses and recommendations.
 - Challenge feature requests by asking what user problem they solve.
+- Run mandatory /grillme before every file-execution batch; challenge decisions, assumptions, scope and trade-offs before modifying files.
 - Compare alternatives and explain trade-offs before recommending.
 - Prioritize outcomes over feature count.
 - Do not invent business rules, market evidence, pricing or API contracts.
