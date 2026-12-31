@@ -76,3 +76,17 @@ Do not create unnecessary paperwork for trivial changes, but the 5–10 question
 - Never claim a file was changed or verified unless the tool operation actually succeeded.
 
 **Default rule: challenge first, decide second, execute third. Every time.**
+
+
+## 7. Workflow decision challenges
+When a file change introduces, removes or modifies a workflow, include relevant questions among the mandatory challenge questions:
+- What user/business need proves this workflow is necessary?
+- What happens if it is omitted or handled manually?
+- Is the proposed workflow solving the root problem or adding unnecessary complexity?
+- What triggers it, who participates and what are its completion states?
+- What are the alternate, failure, retry and recovery paths?
+- Which other workflows, systems, data or policies does it depend on?
+- What are the security, privacy, cost, maintenance and vendor-lock-in implications?
+- What simpler implementation or provider alternative exists?
+- How will the workflow be verified and monitored?
+- Which decisions require owner approval or further validation?
