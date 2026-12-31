@@ -100,11 +100,6 @@ There is no app to run yet: this repository is documents and agent instructions.
 Discovery is sufficiently complete when the target customer and problem are clear, business outcomes and success measures are defined, core journeys and exceptions have been explored, feature opportunities are assessed, major business rules and dependencies are recorded, assumptions and risks are visible, and the owner approves the product direction. Minor details can remain tracked with owners and revisit points.
 
 
-## Mandatory workflow discovery
-
-The agent must proactively discover supporting and domain-specific workflows after analyzing features and user journeys. It must assess whether each workflow is Required, Optional, Not Required or Needs Validation before recommending how to implement it. This includes relevant identity/access, notification, app lifecycle, offline/data synchronization, business operations, reliability and security workflows—but none should be added by default. Each assessment must cover end-to-end behavior, alternate/failure paths, business rules, states, integrations, cross-workflow dependencies and implementation trade-offs. See [Workflow Discovery and Design](02-requirements/workflow-discovery-and-design.md) for the mandatory questions, examples and approval gate.
-
-
 ## Workflow discovery & design
 
 Feature analysis is not complete until the agent has investigated the workflows needed to operate the product. The agent must decide—with rationale—whether each candidate is **Required**, **Optional**, **Not Required** or **Needs Validation**. It must not blindly add authentication, notifications, offline sync or other familiar app capabilities. It must also discover domain-specific workflows, design approved workflows end-to-end, map dependencies and compare implementation approaches with cost/complexity/security/vendor-lock-in trade-offs.
