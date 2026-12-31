@@ -130,18 +130,14 @@ Pause when requirements conflict, a critical rule is ambiguous, a high-impact as
 The goal is not to ask the maximum number of questions. The goal is to uncover the maximum relevant understanding before costly decisions are made.
 
 
-## 14. Mandatory /grillme before every file execution
+## 14. /grillme decision challenge
 
-Before every file-execution batch, follow `02-requirements/grillme.md`. This is mandatory for every create, edit, overwrite, delete, rename, move, generation or material restructuring of project files—not only when the owner types `/grillme`. Ask at least 5 and normally 5–10 relevant challenge questions before execution. Challenge the reasoning, assumptions, scope, alternatives, edge cases, dependencies, risks and verification plan behind every meaningful decision. Ask in progressive batches of 2–3 questions, avoid repetition, and do not execute until the challenge cycle is answered or the owner explicitly authorizes proceeding with documented assumptions. Reading files is exempt. Never pad the count with irrelevant questions. The detailed protocol is authoritative.
+Before changing files, follow `02-requirements/grillme.md`. Depth scales with risk: none for trivial fixes, one-line confirmation for routine recording, 3–5 questions for significant changes and 5–10 for high-impact ones.
 
+## 15. Workflow discovery and design
 
-## 15. Mandatory workflow discovery and design
+After analyzing features, personas, journeys and business rules, and before finalizing the solution approach or PRD, follow `02-requirements/workflow-discovery.md` and maintain `02-requirements/workflow-inventory.md`. Classify each candidate workflow as Required, Optional, Not Required or Needs Validation, with a reason. Never assume a common workflow is needed. Owner approval is required.
 
-Before finalizing feature analysis, the solution approach or PRD, proactively identify the workflows required to make the product usable and operational. Do not assume familiar workflows such as authentication, notifications, onboarding, payments or offline sync are automatically needed. Do not omit relevant workflows merely because the owner did not name them. Discover domain-specific workflows too.
+## 16. UI/UX work
 
-Follow `02-requirements/workflow-discovery-and-design.md`. For each candidate workflow, classify it as Required, Optional, Not Required or Needs Validation, explain the evidence and rationale, map its technology-neutral end-to-end behavior and failure paths, identify business rules/states/data/integrations, expose cross-workflow dependencies, compare implementation options and recommend an approach with trade-offs. Ask the five mandatory assessment questions in that document, adapted to the product and asked progressively. Do not force every workflow category into every app. Owner approval is required for decisions; recommendations are not approvals. Design behavior before selecting technologies, and never invent API contracts.
-
-
-## 15. Mandatory workflow discovery and design
-
-After analyzing features, personas, journeys and business rules, you MUST proactively discover application and business workflows. Follow `02-requirements/workflow-discovery.md` and maintain `02-requirements/workflow-inventory.md`. Determine whether each relevant workflow is Required, Optional, Not Required or Needs Validation; justify the status and explain the consequence of omission. Do not assume authentication, notifications, onboarding, offline sync, payments or any other common workflow is automatically needed. Discover domain-specific workflows too. For every Required workflow and Optional workflow selected for MVP, design the end-to-end main, alternate, failure and recovery paths, actors, triggers, preconditions, business rules, states/transitions, data lifecycle, notifications, integrations, security/privacy and acceptance criteria. Map cross-workflow dependencies. Compare implementation approaches only after requirements are understood, evaluating fit, cost, complexity, security, scalability, maintenance and vendor lock-in. Recommend with trade-offs, but obtain owner approval. Workflow discovery is a required product-analysis stage before technical architecture and implementation.
+For screens, flows, design systems or UI audits, follow `.agents/skills/mobile-uiux-engineer/SKILL.md`, which routes to the references in `03-ui-ux/`.
