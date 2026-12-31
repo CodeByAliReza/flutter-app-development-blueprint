@@ -5,7 +5,7 @@ This directory is the practical mobile product-design reference for Flutter, And
 ## Start here
 1. Read [design-workflow.md](design-workflow.md) before creating or redesigning a flow.
 2. Use [design-foundations.md](design-foundations.md) for hierarchy and product principles.
-3. Use [design-system.md](design-system.md) for tokens and reusable visual rules.
+3. Use [design-system.md](design-system.md) to record approved project tokens, and [design-system-guidance.md](design-system-guidance.md) to understand how to structure them.
 4. Read [platform-guidelines.md](platform-guidelines.md) before iOS/Android interaction decisions.
 5. Use [mobile-patterns.md](mobile-patterns.md) for navigation, forms and common flows.
 6. Use [ui-states.md](ui-states.md) for loading, empty, error, offline and recovery states.
@@ -15,7 +15,7 @@ This directory is the practical mobile product-design reference for Flutter, And
 
 ## Existing project documents
 - [design-guidelines.md](design-guidelines.md) — concise project-wide principles.
-- [design-system.md](design-system.md) — approved project design-system decisions; extend this rather than creating a second system.
+- [design-system.md](design-system.md) — existing project token record; fill placeholders only with approved values.
 - [screen-inventory.md](screen-inventory.md) — screen inventory.
 
 ## Agent entry point
