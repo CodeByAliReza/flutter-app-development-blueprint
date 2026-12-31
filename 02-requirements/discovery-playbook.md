@@ -64,3 +64,7 @@ Identify the riskiest assumptions, define experiments and success thresholds, an
 
 ## When to stop asking
 Stop probing a topic when behavior and decision are clear enough for the current stage, remaining uncertainty is low-impact or explicitly tracked, and further detail would not change the decision. Do not confuse exhaustive questioning with good analysis.
+
+
+## L. Workflow discovery and design (mandatory)
+After feature and journey analysis, derive candidate workflows from actual product context. Use `workflow-discovery.md` and record decisions in `workflow-inventory.md`. Assess identity/access, communications, lifecycle, data/sync, business operations, platform/security and domain-specific processes. Classify each as Required, Optional, Not Required or Needs Validation with rationale. Design selected workflows end-to-end and map cross-workflow dependencies. Do not treat a checklist as a requirement list.
