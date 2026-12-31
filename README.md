@@ -4,9 +4,9 @@ An AI-ready operating system for discovering, evaluating, defining and designing
 
 **This is a product-first blueprint, not a Flutter starter application.** Its primary purpose is business analysis, product strategy, feature discovery and solution approach design. Flutter implementation is deliberately downstream.
 
-## Mandatory decision challenge: /grillme
+## Decision challenge: /grillme
 
-Before every file-execution batch, the agent must run the `/grillme` challenge protocol—even if the owner does not type the command. It must ask at least 5 and normally 5–10 contextual questions, challenge the reasoning behind every meaningful decision, expose assumptions and risks, compare alternatives, and confirm the execution scope before changing files. Questions should be asked progressively (normally 2–3 at a time), not dumped as a generic questionnaire. Reading files is exempt. See [the full /grillme protocol](02-requirements/grillme.md).
+Before changing files, the agent challenges the decision behind the change. The number of questions scales with risk. See [the /grillme protocol](02-requirements/grillme.md).
 
 ## Operating philosophy
 **Discover → Analyze → Decide → Design the approach → Specify → Approve → Develop**
@@ -14,14 +14,18 @@ Before every file-execution batch, the agent must run the `/grillme` challenge p
 Start with the customer, problem and business outcome, not screens or code. The AI agent should interview the product owner progressively, expose missing requirements, challenge assumptions, explore feature opportunities and record decisions.
 
 ## Start a new product
-1. Copy this blueprint into the new product repository.
-2. Open it in Codex, Claude Code or Antigravity.
-3. Ask the agent to start a discovery interview using `AI-INSTRUCTIONS.md`.
-4. Explain the idea in your own words. You do not need complete requirements.
-5. Let the agent ask contextual questions in small batches and adapt follow-ups.
-6. Ask it to update discovery artifacts as decisions become clear.
-7. Review business, feature and solution decisions before approving the PRD.
-8. Only after explicit approval, move to technical planning and implementation.
+There is no app to run yet: this repository is documents and agent instructions.
+
+1. Click **Use this template** or copy the files (including hidden `.agents` and `.claude` folders) into a new repository.
+2. Open it in Claude Code, Codex or Antigravity. `AGENTS.md` and `CLAUDE.md` route the agent to the rules.
+3. Describe your idea. The agent interviews you in small batches.
+4. Review decisions and approve the PRD and technical plan.
+5. Only then create the Flutter project from the repository root:
+   ```bash
+   flutter create --project-name my_app .
+   flutter run
+   ```
+   Replace `my_app` with a lowercase name using underscores.
 
 ### Suggested first prompt
 > Read AI-INSTRUCTIONS.md, README.md and PROJECT-STATUS.md. Act as my Senior Business Analyst and Product Strategist. I have an initial product idea, not finalized requirements. Start an interactive discovery interview. Ask only the highest-value first questions, then adapt your follow-ups to my answers. Do not generate a PRD, design screens or write code yet. Track confirmed facts, assumptions, recommendations, decisions and open questions.
@@ -77,7 +81,7 @@ Start with the customer, problem and business outcome, not screens or code. The 
 - Explore happy paths, alternate paths, failures, exceptions and abuse cases.
 - Separate evidence, confirmed facts, assumptions, hypotheses and recommendations.
 - Challenge feature requests by asking what user problem they solve.
-- Run mandatory /grillme before every file-execution batch; challenge decisions, assumptions, scope and trade-offs before modifying files.
+- Challenge decisions with /grillme before changing files, in proportion to risk.
 - Compare alternatives and explain trade-offs before recommending.
 - Prioritize outcomes over feature count.
 - Do not invent business rules, market evidence, pricing or API contracts.
