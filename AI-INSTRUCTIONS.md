@@ -133,3 +133,10 @@ The goal is not to ask the maximum number of questions. The goal is to uncover t
 ## 14. Mandatory /grillme before every file execution
 
 Before every file-execution batch, follow `02-requirements/grillme.md`. This is mandatory for every create, edit, overwrite, delete, rename, move, generation or material restructuring of project files—not only when the owner types `/grillme`. Ask at least 5 and normally 5–10 relevant challenge questions before execution. Challenge the reasoning, assumptions, scope, alternatives, edge cases, dependencies, risks and verification plan behind every meaningful decision. Ask in progressive batches of 2–3 questions, avoid repetition, and do not execute until the challenge cycle is answered or the owner explicitly authorizes proceeding with documented assumptions. Reading files is exempt. Never pad the count with irrelevant questions. The detailed protocol is authoritative.
+
+
+## 15. Mandatory workflow discovery and design
+
+Before finalizing feature analysis, the solution approach or PRD, proactively identify the workflows required to make the product usable and operational. Do not assume familiar workflows such as authentication, notifications, onboarding, payments or offline sync are automatically needed. Do not omit relevant workflows merely because the owner did not name them. Discover domain-specific workflows too.
+
+Follow `02-requirements/workflow-discovery-and-design.md`. For each candidate workflow, classify it as Required, Optional, Not Required or Needs Validation, explain the evidence and rationale, map its technology-neutral end-to-end behavior and failure paths, identify business rules/states/data/integrations, expose cross-workflow dependencies, compare implementation options and recommend an approach with trade-offs. Ask the five mandatory assessment questions in that document, adapted to the product and asked progressively. Do not force every workflow category into every app. Owner approval is required for decisions; recommendations are not approvals. Design behavior before selecting technologies, and never invent API contracts.
