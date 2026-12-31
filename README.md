@@ -1,68 +1,91 @@
-# Flutter App Development Blueprint
+# Product Discovery & Flutter App Blueprint
 
-A reusable, AI-ready operating system for taking a mobile app from an initial idea to a production release and ongoing maintenance.
+An AI-ready operating system for discovering, evaluating, defining and designing a mobile product before handing an approved solution to development.
 
-This repository is a **process and documentation template**, not a prebuilt Flutter application. Copy it into a new project, complete each phase, and use its approval gates to prevent premature implementation.
+**This is a product-first blueprint, not a Flutter starter application.** Its primary purpose is business analysis, product strategy, feature discovery and solution approach design. Flutter implementation is deliberately downstream.
 
-## How to use
-1. Create a new repository from this template or copy this folder.
-2. Replace all [PLACEHOLDER] values with project-specific information.
-3. Start at `01-idea-and-validation/idea.md`.
-4. Complete each phase and obtain the approval described in `PROJECT-STATUS.md`.
-5. Use `AI-INSTRUCTIONS.md` as the shared operating contract for Claude Code, Codex, Antigravity or another coding agent.
-6. Keep decisions and changes documented. Never treat generated output as automatically approved.
+## Operating philosophy
+**Discover → Analyze → Decide → Design the approach → Specify → Approve → Develop**
 
-## Development lifecycle
-| Phase | Outcome | Exit condition |
+Start with the customer, problem and business outcome, not screens or code. The AI agent should interview the product owner progressively, expose missing requirements, challenge assumptions, explore feature opportunities and record decisions.
+
+## Start a new product
+1. Copy this blueprint into the new product repository.
+2. Open it in Codex, Claude Code or Antigravity.
+3. Ask the agent to start a discovery interview using `AI-INSTRUCTIONS.md`.
+4. Explain the idea in your own words. You do not need complete requirements.
+5. Let the agent ask contextual questions in small batches and adapt follow-ups.
+6. Ask it to update discovery artifacts as decisions become clear.
+7. Review business, feature and solution decisions before approving the PRD.
+8. Only after explicit approval, move to technical planning and implementation.
+
+### Suggested first prompt
+> Read AI-INSTRUCTIONS.md, README.md and PROJECT-STATUS.md. Act as my Senior Business Analyst and Product Strategist. I have an initial product idea, not finalized requirements. Start an interactive discovery interview. Ask only the highest-value first questions, then adapt your follow-ups to my answers. Do not generate a PRD, design screens or write code yet. Track confirmed facts, assumptions, recommendations, decisions and open questions.
+
+## Product lifecycle
+
+| Stage | Main work | Exit gate |
 |---|---|---|
-| 01. Idea & validation | Evidence-backed problem and target user | Problem and opportunity approved |
-| 02. Requirements | Agreed scope, user stories and acceptance criteria | MVP scope approved |
-| 03. UI/UX | User flows, screen inventory and design system | UX and visual direction approved |
-| 04. Technical planning | Architecture, data, API and dependency decisions | Technical design approved |
-| 05. Development | Working features delivered in small increments | Feature acceptance criteria pass |
-| 06. Testing | Verified quality and known-issue list | Release criteria pass |
-| 07. Release | Signed, store-ready build and release notes | Release approved and published |
-| 08. Maintenance | Monitoring, support and improvement process | Ongoing ownership assigned |
+| 01. Opportunity discovery | Business context, customer, problem, goals, constraints | Problem and opportunity understood |
+| 02. Market and customer analysis | Competitors, alternatives, demand, validation evidence | Opportunity decision made |
+| 03. Requirements discovery | Journeys, features, roles, rules, edge cases | Discovery coverage reviewed |
+| 04. Product decisions | Value, MVP, priorities, monetization, exclusions | Product scope approved |
+| 05. Solution approach | User flows, behavior, service blueprint, UX direction | Solution approach approved |
+| 06. Product specification | PRD, stories, acceptance criteria, NFRs | PRD approved |
+| 07. Technical planning | Architecture, data, APIs, feasibility, delivery risks | Technical approach approved |
+| 08. Development and QA | Build, verify, fix, test | Release candidate accepted |
+| 09. Release and learning | Launch, analytics, feedback, iteration | Learn and improve |
 
 ## Repository map
-- `01-idea-and-validation/` — problem, market, competitor and validation work.
-- `02-requirements/` — PRD, user stories and prioritized features.
-- `03-ui-ux/` — mobile design foundations, platform guidance, design system, UX patterns, accessibility, Flutter implementation, audits and templates. Start at [03-ui-ux/README.md](03-ui-ux/README.md).
-- `04-technical-planning/` — architecture, data, API, dependencies and ADRs.
-- `05-development/` — coding standards, folder structure and implementation plan.
-- `06-testing/` — test cases, bug reports and QA checklist.
-- `07-release/` — build, store submission and release notes.
-- `08-maintenance/` — operations, monitoring and maintenance.
-- `AI-INSTRUCTIONS.md` — instructions for AI coding agents.
-- `PROJECT-STATUS.md` — phase gates and current project status.
-- `templates/` — reusable templates for tasks, decisions and reviews.
-- `.agents/skills/mobile-uiux-engineer/` — portable mobile UI/UX Agent Skill.
 
-## Working principles
-- Validate the problem before building the solution.
-- Define the MVP before designing every possible feature.
-- Prefer simple, maintainable architecture over fashionable complexity.
-- Make UI states explicit: loading, empty, success, error, offline and permission denied.
-- Keep secrets out of source control.
-- Do not invent API contracts, business rules or product requirements.
-- Write tests for important business logic and risky flows.
-- Review AI-generated code before accepting it.
-- Record important technical decisions and trade-offs.
-- Ship a small, reliable product before expanding scope.
+### Business and opportunity
+- `01-idea-and-validation/idea.md` — initial idea and problem brief.
+- `01-idea-and-validation/market-research.md` — evidence-led market research.
+- `01-idea-and-validation/competitor-analysis.md` — competitor and alternative analysis.
 
-## Project setup
-- Product name: [PRODUCT_NAME]
-- Description: [DESCRIPTION]
-- Platforms: [ANDROID / IOS / BOTH]
-- Flutter version: [VERSION]
-- State management: [GETX / PROVIDER / RIVERPOD / BLOC / OTHER]
-- Architecture: [FEATURE-FIRST MVC / CLEAN / MVVM / OTHER]
-- Backend: [BACKEND / BaaS / NONE]
-- Data storage: [LOCAL / REMOTE / BOTH]
-- Environments: [DEV / STAGING / PROD]
+### Discovery and product decisions
+- `02-requirements/discovery-playbook.md` — interview method and coverage areas.
+- `02-requirements/discovery-question-bank.md` — contextual question prompts.
+- `02-requirements/feature-discovery-matrix.md` — feature opportunities and decisions.
+- `02-requirements/business-rules.md` — business rules and exception catalog.
+- `02-requirements/decision-log.md` — product decision record.
+- `02-requirements/solution-approach.md` — technology-neutral product solution design.
+- `02-requirements/PRD.md` — consolidated approved product requirements.
+- `02-requirements/feature-list.md`, `user-stories.md` — scoped feature and story details.
 
-## Definition of done
-A feature is complete when acceptance criteria pass; loading, empty, error and edge states are handled; validation and permissions are handled; relevant tests pass; accessibility and responsive layout are checked; analytics do not leak sensitive data; code is reviewed; and no known blocker remains.
+### Solution and delivery
+- `03-ui-ux/` — UX research, flows, screen inventory and design foundations.
+- `04-technical-planning/` — technical feasibility, architecture, data, APIs and dependencies.
+- `05-development/` — implementation standards and plan.
+- `06-testing/` — test cases, QA and issue tracking.
+- `07-release/` — release readiness and store submission.
+- `08-maintenance/` — monitoring and continuous improvement.
 
-## License
-Choose a license before publishing this repository. If private, document internal usage and ownership rules.
+### Operating controls
+- `AI-INSTRUCTIONS.md` — shared AI operating contract.
+- `PROJECT-STATUS.md` — stage tracker, discovery register and approval gates.
+- `templates/` — reusable decision and delivery templates.
+
+## Core principles
+- The initial idea is a hypothesis, not a specification.
+- Interview progressively; don't dump a giant questionnaire.
+- Ask about real behavior and recent examples, not only hypothetical preferences.
+- Explore happy paths, alternate paths, failures, exceptions and abuse cases.
+- Separate evidence, confirmed facts, assumptions, hypotheses and recommendations.
+- Challenge feature requests by asking what user problem they solve.
+- Compare alternatives and explain trade-offs before recommending.
+- Prioritize outcomes over feature count.
+- Do not invent business rules, market evidence, pricing or API contracts.
+- Keep the owner in control of product decisions.
+- No implementation without explicit approval.
+
+## Project profile
+- Product: `[PRODUCT_NAME]`
+- Product owner: `[OWNER]`
+- Target customers: `[TO_BE_DISCOVERED]`
+- Business model: `[TO_BE_EVALUATED]`
+- Platforms: `[TO_BE_DECIDED]`
+- Current stage: `01 — Opportunity discovery`
+
+## Definition of product-discovery complete
+Discovery is sufficiently complete when the target customer and problem are clear, business outcomes and success measures are defined, core journeys and exceptions have been explored, feature opportunities are assessed, major business rules and dependencies are recorded, assumptions and risks are visible, and the owner approves the product direction. Minor details can remain tracked with owners and revisit points.
