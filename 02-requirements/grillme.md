@@ -43,6 +43,7 @@ For material changes record the requested decision, questions and answers, assum
 - Never be hostile or argumentative for its own sake.
 - Do not ask questions already answered or available in project documents.
 - Do not treat silence or an agent recommendation as approval.
+- Get separate confirmation before irreversible or destructive actions, even if the owner said to proceed.
 - Do not silently change business policy, product scope, monetization, data handling, security posture or architecture.
 - Never claim a file was changed or verified unless the operation succeeded.
 
