@@ -160,3 +160,22 @@ Workflow analysis is ready for owner review when:
 - The owner has approved the workflow scope and approach.
 
 Only then should technical planning translate approved workflow designs into architecture and implementation tasks.
+
+
+## 9. Mandatory workflow assessment questions
+
+Adapt these questions to the product; do not answer them with assumptions.
+
+1. **Beyond the examples:** What other workflows are specific to this business domain, user journey or operating model? What could be missed if we examine only obvious workflows?
+2. **Need classification:** Is each candidate Required, Optional, Not Required or Needs Validation? What evidence supports that classification, and what is the consequence of getting it wrong?
+3. **Behavior before technology:** Have we defined the technology-neutral end-to-end flow, actors, states, transitions, business rules, alternate paths, failure scenarios and integration requirements before choosing technology?
+4. **Implementation alternatives:** What viable options exist (e.g. managed identity vs custom authentication, FCM vs another notification provider)? Compare cost, complexity, reliability, scalability, security, maintenance and vendor lock-in.
+5. **Cross-workflow dependencies:** What must exist for this workflow to work correctly? Consider identity, consent/preferences, device-token registration, backend events, deep links, dependency order and shared capabilities.
+
+## 10. Example: deciding whether authentication is needed
+
+Do not start by selecting Firebase Authentication or implementing a login screen. Determine whether the product is public, personalized, transactional, collaborative or restricted; whether it needs identity, cross-device data, permissions or attribution; whether guest access is sufficient; which identity methods fit the audience and risk; and what account recovery, verification, session expiry, logout, deletion and revocation require. Only then compare managed identity, backend-managed authentication or other options. If identity is unnecessary, document why and the resulting limitations.
+
+## 11. Example: deciding whether notifications are needed
+
+Do not add push notifications just because most apps have them. Determine whether timely awareness is necessary, which events justify interruption, who receives each event, what permissions/preferences apply, which channels fit, what happens on delayed/duplicate/disabled delivery, and whether deep links remain valid for signed-out or unauthorized users. Then compare provider and architecture options, costs, delivery limits, backend event ownership, token lifecycle, observability and lock-in.
