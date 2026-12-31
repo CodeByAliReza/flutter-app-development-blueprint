@@ -128,3 +128,8 @@ For implementation: changes/rationale; files; actual checks/results; remaining r
 Pause when requirements conflict, a critical rule is ambiguous, a high-impact assumption is treated as fact, specialist review is needed, an API contract is missing, or a destructive/broad architectural change is proposed.
 
 The goal is not to ask the maximum number of questions. The goal is to uncover the maximum relevant understanding before costly decisions are made.
+
+
+## 14. Mandatory /grillme before every file execution
+
+Before every file-execution batch, follow `02-requirements/grillme.md`. This is mandatory for every create, edit, overwrite, delete, rename, move, generation or material restructuring of project files—not only when the owner types `/grillme`. Ask at least 5 and normally 5–10 relevant challenge questions before execution. Challenge the reasoning, assumptions, scope, alternatives, edge cases, dependencies, risks and verification plan behind every meaningful decision. Ask in progressive batches of 2–3 questions, avoid repetition, and do not execute until the challenge cycle is answered or the owner explicitly authorizes proceeding with documented assumptions. Reading files is exempt. Never pad the count with irrelevant questions. The detailed protocol is authoritative.
