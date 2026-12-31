@@ -65,3 +65,7 @@ Link each capability to the feature discovery matrix and business rules. Describ
 - Technical review:
 - Status:
 - Date:
+
+
+## 11. Workflow architecture (required before technical architecture)
+Link approved workflows from `workflow-inventory.md`. For each workflow include trigger, actors, preconditions, main/alternate/failure/recovery paths, business rules, states/transitions, data lifecycle, integrations, notifications, security/privacy and acceptance criteria. Include a dependency map and identify shared capabilities and ownership. Compare viable implementation options only after behavior is clear; document cost, complexity, scalability, maintenance, security and vendor lock-in trade-offs. Record owner approval before technical commitments.
