@@ -72,3 +72,18 @@ Allowed statuses: Not explored, In progress, Answered, Assumed, Blocked, Not app
 | Date | Change | Reason | Owner |
 |---|---|---|---|
 | `[DATE]` | Project initialized | New product | `[OWNER]` |
+
+
+## Workflow discovery register
+
+| Workflow / capability | Classification | Evidence / rationale | Dependencies | Owner decision | Status |
+|---|---|---|---|---|---|
+| Identity and access | Not assessed | | | | Not explored |
+| Notifications and communication | Not assessed | | | | Not explored |
+| Onboarding and app lifecycle | Not assessed | | | | Not explored |
+| Offline data and synchronization | Not assessed | | | | Not explored |
+| Business-domain workflows | Not assessed | | | | Not explored |
+| Reliability, security and governance | Not assessed | | | | Not explored |
+| Other discovered workflows | Not assessed | | | | Not explored |
+
+Classification must be one of Required, Optional, Not Required or Needs Validation. Not assessed is only an initial tracker state, not a final workflow decision. Link detailed workflow records and decisions from the workflow discovery document and decision log.
